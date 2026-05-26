@@ -2,11 +2,12 @@
   "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
   "version": 1,
   "cli": {
-    "packageManager": "npm"
+    "packageManager": "npm",
+    "analytics": "60229652-b7d4-4308-ba32-8a55db26717f"
   },
   "newProjectRoot": "projects",
   "projects": {
-    "PintuCord": {
+    "Florix": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -38,6 +39,11 @@
           },
           "configurations": {
             "production": {
+              "optimization": {
+                "fonts": {
+                  "inline": false
+                }
+              },
               "budgets": [
                 {
                   "type": "initial",
@@ -64,10 +70,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "PintuCord:build:production"
+              "buildTarget": "Florix:build:production"
             },
             "development": {
-              "buildTarget": "PintuCord:build:development"
+              "buildTarget": "Florix:build:development"
             }
           },
           "defaultConfiguration": "development"

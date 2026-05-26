@@ -1,3 +1,41 @@
-/* You can add global styles to this file, and also import other style files */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
 
-@import 'tailwindcss';
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply font-redhat transition-colors duration-300;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-viga;
+  }
+}
+
+.font-oleo {
+  font-family: 'Oleo Script', cursive;
+}
+
+.font-viga {
+  font-family: 'Viga', sans-serif;
+}
+
+.font-redhat {
+  font-family: 'Red Hat Text', sans-serif;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(234, 179, 8, 0.1);
+}
+
+.dark .glass {
+  background: rgba(0, 0, 0, 0.3);
+  border: 1px solid rgba(234, 179, 8, 0.05);
+}

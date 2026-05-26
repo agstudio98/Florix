@@ -1,0 +1,102 @@
+{
+  "NAV": {
+    "HOME": "Inicio",
+    "CATALOG": "Catálogo",
+    "LOGIN": "Entrar",
+    "LOGOUT": "Salir",
+    "SUPPORT": "Soporte",
+    "LANGUAGE": "Idioma",
+    "MODE": "Modo"
+  },
+  "HOME": {
+    "MAIN": {
+      "TITLE": "Florix",
+      "SLOGAN": "Donde la naturaleza florece en cada rincón"
+    },
+    "WHO": {
+      "TITLE": "Quiénes Somos",
+      "DESC": "Somos un vivero familiar ubicado en el corazón de Barrio Alto Alberdi. Desde 2026, nos dedicamos a traer la frescura del campo a tu hogar."
+    },
+    "SLOGANS": {
+      "TITLE": "Nuestros Valores",
+      "ORGANIC": "100% Orgánico",
+      "LOCAL": "Producción Local",
+      "EXPERT": "Cuidado Experto"
+    },
+    "TIMELINE": {
+      "TITLE": "Nuestra Historia",
+      "START": "Fundación",
+      "EXPANSION": "Primera Sucursal",
+      "NOW": "Líderes en el Sector"
+    },
+    "TOP": {
+      "TITLE": "Productos en Promoción",
+      "VIEW_ALL": "Ver todos"
+    },
+    "EVENTS": {
+      "TITLE": "Próximos Eventos",
+      "WORKSHOP": "Taller de Poda",
+      "SALE": "Feria de Invierno"
+    },
+    "PAYS": {
+      "TITLE": "Métodos de Pago",
+      "OFFER": "10% de descuento con efectivo"
+    }
+  },
+  "CATALOG": {
+    "TITLE": "Nuestro Catálogo",
+    "FILTER": "Filtrar productos",
+    "SEARCH": "Buscar...",
+    "CATEGORY": "Categoría",
+    "PRICE": "Precio",
+    "BUY": "Pedir ahora",
+    "CONFIRM": "Confirmar Pedido",
+    "PAGINATION": "Página {{page}} de {{total}}",
+    "CATEGORIES": {
+      "ALL": "Todas",
+      "INTERIOR": "Plantas Interior",
+      "TOOLS": "Herramientas",
+      "SUBSTRATES": "Sustratos",
+      "SEEDS": "Semillas"
+    },
+    "PRODUCTS": {
+      "KENTIA": "Palmera Kentia",
+      "SHOVEL": "Pala de Acero",
+      "SOIL": "Tierra Fértil 10kg",
+      "SUNFLOWER": "Semillas Girasol",
+      "CACTUS": "Cactus Mix",
+      "PRUNER": "Tijera Poda",
+      "HUMUS": "Humus Lombriz",
+      "LAVENDER": "Lavanda"
+    },
+    "MODAL": {
+      "THANKS": "¡Gracias por elegirnos!",
+      "MESSAGE": "Has seleccionado <b>{{product}}</b>. Estamos preparando todo para redirigirte a nuestra plataforma de pago seguro.",
+      "CLOSE": "Entendido"
+    }
+  },
+  "SUPPORT": {
+    "TITLE": "Soporte Técnico",
+    "HISTORY": "Historia de Reclamos",
+    "CHAT": "Chat de Soporte",
+    "SEND": "Enviar",
+    "PLACEHOLDER": "Escribe tu mensaje..."
+  },
+  "USER": {
+    "TITLE": "Cuenta de Usuario",
+    "LOGIN_DESC": "Accede a tu cuenta",
+    "GOOGLE": "Entrar con Google",
+    "MAINTENANCE": "Conexión no disponible, en mantenimiento"
+  },
+  "FOOTER": {
+    "TITLE": "Florix",
+    "ABOUT": "Traemos la belleza de la naturaleza a tu puerta.",
+    "QUICK_LINKS": "Enlaces Rápidos",
+    "CONTACT": "Contacto",
+    "ADDRESS": "Av. Sol de mayo 900, Barrio Alto Alberdi",
+    "PHONE": "+54 351 1234567",
+    "EMAIL": "hola@florix.com",
+    "DESIGNED_BY": "Desarrollado por Ag Studio's 2026",
+    "RIGHTS": "Todos los derechos reservados."
+  }
+}

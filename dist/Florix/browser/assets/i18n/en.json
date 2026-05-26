@@ -1,0 +1,102 @@
+{
+  "NAV": {
+    "HOME": "Home",
+    "CATALOG": "Catalog",
+    "LOGIN": "Login",
+    "LOGOUT": "Logout",
+    "SUPPORT": "Support",
+    "LANGUAGE": "Language",
+    "MODE": "Mode"
+  },
+  "HOME": {
+    "MAIN": {
+      "TITLE": "Florix",
+      "SLOGAN": "Where nature flourishes in every corner"
+    },
+    "WHO": {
+      "TITLE": "Who We Are",
+      "DESC": "We are a family nursery located in the heart of Barrio Alto Alberdi. Since 2026, we have been dedicated to bringing the freshness of the countryside to your home."
+    },
+    "SLOGANS": {
+      "TITLE": "Our Values",
+      "ORGANIC": "100% Organic",
+      "LOCAL": "Local Production",
+      "EXPERT": "Expert Care"
+    },
+    "TIMELINE": {
+      "TITLE": "Our History",
+      "START": "Foundation",
+      "EXPANSION": "First Branch",
+      "NOW": "Industry Leaders"
+    },
+    "TOP": {
+      "TITLE": "Promotional Products",
+      "VIEW_ALL": "View all"
+    },
+    "EVENTS": {
+      "TITLE": "Upcoming Events",
+      "WORKSHOP": "Pruning Workshop",
+      "SALE": "Winter Fair"
+    },
+    "PAYS": {
+      "TITLE": "Payment Methods",
+      "OFFER": "10% discount with cash"
+    }
+  },
+  "CATALOG": {
+    "TITLE": "Our Catalog",
+    "FILTER": "Filter products",
+    "SEARCH": "Search...",
+    "CATEGORY": "Category",
+    "PRICE": "Price",
+    "BUY": "Order now",
+    "CONFIRM": "Confirm Order",
+    "PAGINATION": "Page {{page}} of {{total}}",
+    "CATEGORIES": {
+      "ALL": "All",
+      "INTERIOR": "Indoor Plants",
+      "TOOLS": "Tools",
+      "SUBSTRATES": "Substrates",
+      "SEEDS": "Seeds"
+    },
+    "PRODUCTS": {
+      "KENTIA": "Kentia Palm",
+      "SHOVEL": "Steel Shovel",
+      "SOIL": "Fertile Soil 10kg",
+      "SUNFLOWER": "Sunflower Seeds",
+      "CACTUS": "Cactus Mix",
+      "PRUNER": "Pruning Shears",
+      "HUMUS": "Earthworm Humus",
+      "LAVENDER": "Lavender"
+    },
+    "MODAL": {
+      "THANKS": "Thanks for choosing us!",
+      "MESSAGE": "You have selected <b>{{product}}</b>. We are preparing everything to redirect you to our secure payment platform.",
+      "CLOSE": "Got it"
+    }
+  },
+  "SUPPORT": {
+    "TITLE": "Technical Support",
+    "HISTORY": "Claim History",
+    "CHAT": "Support Chat",
+    "SEND": "Send",
+    "PLACEHOLDER": "Type your message..."
+  },
+  "USER": {
+    "TITLE": "User Account",
+    "LOGIN_DESC": "Access your account",
+    "GOOGLE": "Login with Google",
+    "MAINTENANCE": "Connection not available, under maintenance"
+  },
+  "FOOTER": {
+    "TITLE": "Florix",
+    "ABOUT": "Bringing nature's beauty to your doorstep.",
+    "QUICK_LINKS": "Quick Links",
+    "CONTACT": "Contact",
+    "ADDRESS": "900 Sol de Mayo Ave, Barrio Alto Alberdi",
+    "PHONE": "+54 351 1234567",
+    "EMAIL": "hello@florix.com",
+    "DESIGNED_BY": "Developed by Ag Studio's 2026",
+    "RIGHTS": "All rights reserved."
+  }
+}
